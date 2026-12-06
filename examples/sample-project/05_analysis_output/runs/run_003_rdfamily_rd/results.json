@@ -1,0 +1,162 @@
+{
+  "module": "rdfamily",
+  "analysis": "rd",
+  "status": "ok",
+  "r_version": "4.6.0",
+  "run_at": "2026-12-06 23:14:48",
+  "options": {
+    "outcome": "y",
+    "running": "x",
+    "cutoff": 0
+  },
+  "data_file": "<project>\\data.csv",
+  "n_rows": 3000,
+  "module_version": "1.0.0",
+  "r_function": "rd",
+  "elapsed_sec": 0.95,
+  "warnings": [],
+  "results": [
+    {
+      "name": "notes",
+      "type": "Html",
+      "title": "Notes",
+      "visible": false,
+      "content": ""
+    },
+    {
+      "name": "design",
+      "type": "Table",
+      "title": "Design and sample",
+      "visible": true,
+      "columns": ["side", "n", "nh", "h", "b"],
+      "col_titles": {
+        "side": "",
+        "n": "Observations",
+        "nh": "Effective observations (within h)",
+        "h": "Bandwidth h",
+        "b": "Bandwidth b (bias)"
+      },
+      "rows": [
+        {
+          "side": "Left of cutoff",
+          "n": 1492,
+          "nh": 519,
+          "h": 0.335985652662517,
+          "b": 0.516711754882657
+        },
+        {
+          "side": "Right of cutoff",
+          "n": 1508,
+          "nh": 496,
+          "h": 0.335985652662517,
+          "b": 0.516711754882657
+        }
+      ],
+      "notes": [
+        "Cutoff 0; order p = 1, bias order q = 2. Kernel: Triangular. Bandwidth selector: mserd. Variance estimator: nn."
+      ]
+    },
+    {
+      "name": "estimates",
+      "type": "Table",
+      "title": "RD treatment effect",
+      "visible": true,
+      "columns": ["method", "coef", "se", "z", "p", "lo", "hi"],
+      "col_titles": {
+        "method": "Method",
+        "coef": "Estimate",
+        "se": "Std. error",
+        "z": "z",
+        "p": "p",
+        "lo": "Lower",
+        "hi": "Upper"
+      },
+      "rows": [
+        {
+          "method": "Conventional",
+          "coef": 1.01517106688511,
+          "se": 0.143554240506839,
+          "z": 7.07168985953254,
+          "p": 1.53058203674711e-12,
+          "lo": 0.733809925663701,
+          "hi": 1.29653220810651
+        },
+        {
+          "method": "Bias-corrected",
+          "coef": 1.03956707757653,
+          "se": 0.143554240506839,
+          "z": 7.24163266724962,
+          "p": 4.43315213946387e-13,
+          "lo": 0.758205936355126,
+          "hi": 1.32092821879794
+        },
+        {
+          "method": "Robust",
+          "coef": 1.03956707757653,
+          "se": 0.172448308414205,
+          "z": 6.02828225533873,
+          "p": 1.6571146288107e-09,
+          "lo": 0.701574603889834,
+          "hi": 1.37755955126323
+        }
+      ],
+      "notes": [
+        "Sharp RD. Bias-corrected and Robust use the bias-corrected estimate; Robust adds the variance correction of Calonico et al. (2014). Confidence level 95%."
+      ]
+    },
+    {
+      "name": "firstStage",
+      "type": "Table",
+      "title": "First stage (jump in treatment received)",
+      "visible": false,
+      "columns": ["method", "coef", "se", "p", "lo", "hi"],
+      "col_titles": {
+        "method": "Method",
+        "coef": "Estimate",
+        "se": "Std. error",
+        "p": "p",
+        "lo": "Lower",
+        "hi": "Upper"
+      },
+      "rows": [
+        {
+          "method": "Conventional",
+          "coef": null,
+          "se": null,
+          "p": null,
+          "lo": null,
+          "hi": null
+        },
+        {
+          "method": "Bias-corrected",
+          "coef": null,
+          "se": null,
+          "p": null,
+          "lo": null,
+          "hi": null
+        },
+        {
+          "method": "Robust",
+          "coef": null,
+          "se": null,
+          "p": null,
+          "lo": null,
+          "hi": null
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "rdPlot",
+      "type": "Image",
+      "title": "RD plot",
+      "visible": true,
+      "file": "rd_01.png"
+    }
+  ],
+  "refs": [
+    "calonico2014",
+    "rdrobust",
+    "cattaneo2022"
+  ]
+}

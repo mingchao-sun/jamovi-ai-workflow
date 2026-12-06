@@ -1,0 +1,2 @@
+Covariate,Estimate,Robust s.e.,Robust p,Lower,Upper,h (left),h (right),N (left),N (right)
+age,0.9249,0.7779,0.2344,-0.5996,2.4495,0.3665,0.3665,572,548

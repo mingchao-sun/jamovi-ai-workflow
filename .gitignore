@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dev/
+*.log
+.Rhistory
+Rplots.pdf
+# project folders created by the tools while testing
+/proj*/
+/out/
+test-project/

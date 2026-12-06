@@ -1,0 +1,87 @@
+{
+  "module": "rdfamily",
+  "analysis": "rddens",
+  "status": "ok",
+  "r_version": "4.6.0",
+  "run_at": "2026-12-06 23:14:32",
+  "options": {
+    "running": "x",
+    "cutoff": 0
+  },
+  "data_file": "<project>\\data.csv",
+  "n_rows": 3000,
+  "module_version": "1.0.0",
+  "r_function": "rddens",
+  "elapsed_sec": 1.18,
+  "warnings": [],
+  "results": [
+    {
+      "name": "notes",
+      "type": "Html",
+      "title": "Notes",
+      "visible": false,
+      "content": ""
+    },
+    {
+      "name": "test",
+      "type": "Table",
+      "title": "Density discontinuity test",
+      "visible": true,
+      "columns": ["hypothesis", "t", "p"],
+      "col_titles": {
+        "hypothesis": "H0",
+        "t": "T statistic",
+        "p": "p"
+      },
+      "rows": [
+        {
+          "hypothesis": "Density continuous at the cutoff",
+          "t": 1.40638518054049,
+          "p": 0.159609778420056
+        }
+      ],
+      "notes": [
+        "Variance estimator: jackknife. A small p-value is evidence of sorting or manipulation around the cutoff."
+      ]
+    },
+    {
+      "name": "sample",
+      "type": "Table",
+      "title": "Sample and bandwidths",
+      "visible": true,
+      "columns": ["side", "n", "nh", "h"],
+      "col_titles": {
+        "side": "",
+        "n": "Observations",
+        "nh": "Effective observations",
+        "h": "Bandwidth"
+      },
+      "rows": [
+        {
+          "side": "Left of cutoff",
+          "n": 1492,
+          "nh": 540,
+          "h": 0.347050834727675
+        },
+        {
+          "side": "Right of cutoff",
+          "n": 1508,
+          "nh": 622,
+          "h": 0.422333377669612
+        }
+      ],
+      "notes": []
+    },
+    {
+      "name": "densPlot",
+      "type": "Image",
+      "title": "Estimated density",
+      "visible": true,
+      "file": "rddens_01.png"
+    }
+  ],
+  "refs": [
+    "cattaneo2020",
+    "rddensity"
+  ]
+}

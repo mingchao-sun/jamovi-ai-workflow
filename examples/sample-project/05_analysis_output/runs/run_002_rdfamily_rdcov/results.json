@@ -1,0 +1,74 @@
+{
+  "module": "rdfamily",
+  "analysis": "rdcov",
+  "status": "ok",
+  "r_version": "4.6.0",
+  "run_at": "2026-12-06 23:14:40",
+  "options": {
+    "covs": "age",
+    "running": "x",
+    "cutoff": 0
+  },
+  "data_file": "<project>\\data.csv",
+  "n_rows": 3000,
+  "module_version": "1.0.0",
+  "r_function": "rdcov",
+  "elapsed_sec": 0.84,
+  "warnings": [],
+  "results": [
+    {
+      "name": "notes",
+      "type": "Html",
+      "title": "Notes",
+      "visible": false,
+      "content": ""
+    },
+    {
+      "name": "balance",
+      "type": "Table",
+      "title": "RD effect on each covariate",
+      "visible": true,
+      "columns": ["label", "coef", "se", "p", "lo", "hi", "hl", "hr", "nl", "nr"],
+      "col_titles": {
+        "label": "Covariate",
+        "coef": "Estimate",
+        "se": "Robust s.e.",
+        "p": "Robust p",
+        "lo": "Lower",
+        "hi": "Upper",
+        "hl": "h (left)",
+        "hr": "h (right)",
+        "nl": "N (left)",
+        "nr": "N (right)"
+      },
+      "rows": [
+        {
+          "label": "age",
+          "coef": 0.924937118440411,
+          "se": 0.777850060991943,
+          "p": 0.234402538540428,
+          "lo": -0.599620986476081,
+          "hi": 2.4494952233569,
+          "hl": 0.366512551447555,
+          "hr": 0.366512551447555,
+          "nl": 572,
+          "nr": 548
+        }
+      ],
+      "notes": [
+        "Each row is a separate RD regression with the covariate as the outcome and its own MSE/CER-optimal bandwidth. Estimate is bias-corrected; s.e., p and CI are robust. Balance is supported when the effects are small and not significant."
+      ]
+    },
+    {
+      "name": "balPlot",
+      "type": "Image",
+      "title": "Standardized RD effects on covariates",
+      "visible": true,
+      "file": "rdcov_01.png"
+    }
+  ],
+  "refs": [
+    "calonico2014",
+    "cattaneo2022"
+  ]
+}
